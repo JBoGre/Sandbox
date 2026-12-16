@@ -839,13 +839,16 @@ function chargeLevelNoTiles(){
 	
 	change_BlockResolution(BlockResolution)
 	limits_and_alture()
-	ImageTo.addEventListener("load", (e) => {
-		buton[1](0)
-		if(SAVE.Script != undefined){
+	
+	if(SAVE.Script != undefined){
 		Boregito(SAVE.Script)
 		LevelScript = SAVE.Script
-		}
+	}
+	
+	ImageTo.addEventListener("load", (e) => {
+		buton[1](0)
 	})
+
 	
 }
 function Save_Level_NoTiles(){
